@@ -347,10 +347,31 @@ footer{margin-top:var(--gap);border-top:1px solid var(--border);justify-content:
  .client .ic-outbound{width:15px;height:15px}
 }
 
+.paper-profiles{display:flex;align-items:center;flex-wrap:wrap;gap:8px 22px}
+.paper-profiles .textlink{white-space:nowrap;min-height:32px}
+@media(min-width:761px) and (max-width:955px){
+ .social{gap:2px}.social .iconbtn{width:36px}.hero-cta{gap:12px}.hero-cta .primary{padding-inline:14px}
+}
+@media(max-width:510px){
+ .hero-cta{flex-direction:column;gap:10px}
+ .paper-profiles{width:100%;justify-content:space-between;gap:6px}
+ #publications .paper-profiles .textlink{font-size:.82rem;gap:4px;min-height:38px}
+}
+@media(max-width:448px){
+ .paper-profiles .icon{display:none}
+ #publications .paper-profiles .textlink{font-size:clamp(.735rem,3.45vw,.89rem)}
+}
+@media(max-width:350px){
+ .paper-profiles{display:grid;grid-template-columns:auto auto;justify-content:start;column-gap:18px}
+ #publications .paper-profiles .textlink{min-height:30px;font-size:.82rem}
+}
+
 </style>
 </head>
 <body>
-<svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><symbol id="i-outbound" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M6.8 6H18v11.2"/></symbol>
+<svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><symbol id="i-semantic" viewBox="0 0 24 24"><path d="M12 9Q7 5 2 6v13q5-1 10 2 5-3 10-2V9M12 9v12"/><path d="m5 14 3-2 3 2 6-9"/><circle cx="18.2" cy="3.7" r="1.6"/></symbol>
+<symbol id="i-review" viewBox="0 0 24 24"><path d="M14 2H5a1 1 0 0 0-1 1v18a1 1 0 0 0 1 1h14a1 1 0 0 0 1-1V8l-6-6Zm0 0v6h6M8 8h2m-2 6 3 3 5-6"/></symbol>
+<symbol id="i-outbound" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M6.8 6H18v11.2"/></symbol>
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
 <symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 3.7 5.5V11c0 5.2 4.6 9 8.3 11 3.7-2 8.3-5.8 8.3-11V5.5L12 2Z"/><path d="m8.6 11.8 2.3 2.3 4.7-5"/></symbol>
 <symbol id="i-messages" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-6 4v-4a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2Z"/><path d="M6 8.5h12M6 12.5h8"/></symbol>
@@ -418,6 +439,8 @@ footer{margin-top:var(--gap);border-top:1px solid var(--border);justify-content:
     <div class="social" aria-label="Online profiles">
      <a class="iconbtn" aria-label="GitHub" title="GitHub" href="https://github.com/mkskhalid"><svg class="icon ic-github" aria-hidden="true"><use href="#i-github"/></svg></a>
      <a class="iconbtn" aria-label="Google Scholar" title="Google Scholar" href="https://scholar.google.com/citations?user=fC0U07sAAAAJ&amp;hl=en"><svg class="icon ic-scholar" aria-hidden="true"><use href="#i-scholar"/></svg></a>
+     <a class="iconbtn" aria-label="Semantic Scholar" title="Semantic Scholar" href="https://www.semanticscholar.org/author/Muhammad-Khalid/2128125590" target="_blank" rel="noopener noreferrer"><svg class="icon ic-semantic" aria-hidden="true"><use href="#i-semantic"/></svg></a>
+     <a class="iconbtn" aria-label="OpenReview" title="OpenReview" href="https://openreview.net/profile?id=%7EMuhammad_Khalid3" target="_blank" rel="noopener noreferrer"><svg class="icon ic-review" aria-hidden="true"><use href="#i-review"/></svg></a>
      <a class="iconbtn" aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/muhammad-khalid-4a5490a9/"><svg class="icon ic-linkedin" aria-hidden="true"><use href="#i-linkedin"/></svg></a>
      <a class="iconbtn" aria-label="ORCID" title="ORCID" href="https://orcid.org/0009-0009-0416-4129"><svg class="icon ic-orcid" aria-hidden="true"><use href="#i-orcid"/></svg></a>
     </div>
@@ -454,7 +477,7 @@ footer{margin-top:var(--gap);border-top:1px solid var(--border);justify-content:
   </div>
  </section>
 <section id="publications" data-acad class="gh-section">
- <div class="gh-section-head"><h2>Publications</h2><a class="textlink" href="https://scholar.google.com/citations?user=fC0U07sAAAAJ&amp;hl=en"><svg class="icon ic-scholar" aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a></div>
+ <div class="gh-section-head"><h2>Publications</h2><nav class="paper-profiles" aria-label="Academic profiles"><a class="textlink" href="https://scholar.google.com/citations?user=fC0U07sAAAAJ&amp;hl=en"><svg class="icon ic-scholar" aria-hidden="true"><use href="#i-scholar"/></svg>Google Scholar</a><a class="textlink" href="https://www.semanticscholar.org/author/Muhammad-Khalid/2128125590" target="_blank" rel="noopener noreferrer"><svg class="icon ic-semantic" aria-hidden="true"><use href="#i-semantic"/></svg>Semantic Scholar</a><a class="textlink" href="https://openreview.net/profile?id=%7EMuhammad_Khalid3" target="_blank" rel="noopener noreferrer"><svg class="icon ic-review" aria-hidden="true"><use href="#i-review"/></svg>OpenReview</a></nav></div>
  <div class="scholar-summary">
   <div class="stats">
    <dl>
