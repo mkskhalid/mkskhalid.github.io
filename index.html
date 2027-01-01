@@ -294,10 +294,65 @@ footer{margin-top:var(--gap);border-top:1px solid var(--border);justify-content:
  .scholar-summary{padding-inline:4%}
 }
 
+/* Professional portfolio */
+.hero-project,.project-empty button{color:var(--link)}
+.hero-project:hover,.project-empty button:hover{text-decoration:underline;text-underline-offset:4px}
+.work-shortcut{margin:4px 0 18px}
+.work-shortcut .icon{transform:rotate(135deg)}
+.project-head{gap:16px}
+#project-total{font-size:.9rem;color:var(--link);font-weight:700;line-height:1.35;letter-spacing:0;font-variant-numeric:tabular-nums;background:var(--glow);padding:4px 9px;border-radius:9px;white-space:nowrap}
+.project-search{display:flex;align-items:center;gap:10px;max-width:100%;width:258px;padding:0 12px;color:var(--soft);background:var(--canvas);border:1px solid var(--border);border-radius:10px}
+.project-search:focus-within{box-shadow:0 0 0 3px var(--glow);border-color:var(--link)}
+.project-search input{color:var(--text);background:transparent;outline:0;border:none;min-width:0;flex:1;height:44px;padding:0;font:inherit;font-size:.94rem}
+.project-search input::placeholder{color:var(--soft);opacity:1}
+.project-search input::-webkit-search-cancel-button{display:none}
+#clear-projects{display:grid;place-items:center;flex:none;width:36px;height:40px;margin-right:-9px}
+#clear-projects:hover{color:var(--text)}
+.project-search .icon{width:18px;height:18px}
+#website-list{padding:0;margin:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px 16px}
+.client a{display:flex;align-items:center;gap:14px;padding:14px 17px;min-height:70px;height:100%;border:1px solid var(--border);border-radius:12px;background:var(--canvas);transition:border-color .16s,background .16s}
+.client-mark{display:grid;place-items:center;flex:none;background:color-mix(in srgb,var(--tint) 10%,var(--canvas));border:1px solid color-mix(in srgb,var(--tint) 15%,transparent);color:var(--tint);width:40px;height:40px;border-radius:10px;font-size:.82rem;letter-spacing:-.02em;font-weight:700}
+.project-host{font-size:1.03rem;overflow-wrap:anywhere;letter-spacing:-.018em;line-height:1.3}
+.client .ic-outbound{margin-left:auto;color:var(--soft);width:17px;height:17px;transition:transform .16s}
+.client a:is(:hover,:focus-visible){background:color-mix(in srgb,var(--tint) 4%,var(--canvas));border-color:color-mix(in srgb,var(--tint) 60%,var(--border))}
+.client a:is(:hover,:focus-visible) .ic-outbound{color:var(--tint);transform:translate(2px,-2px)}
+.project-empty{padding:24px 0;border-top:1px solid var(--border);color:var(--muted)}
+.project-empty button{margin-left:6px}
+@media(max-width:1190px){
+ .nav-links{gap:16px}.top{gap:14px}
+ .client a{gap:10px;padding:12px}.project-host{font-size:.96rem}
+ #website-list{gap:10px}
+}
+@media(max-width:1050px){
+ #website-list{grid-template-columns:repeat(2,minmax(0,1fr))}
+ .nav-links{gap:13px}.top{gap:10px}
+}
+@media(min-width:951px) and (max-width:1000px){#cv .long{display:none}}
+@media(max-width:735px){
+ #website-list{grid-template-columns:minmax(0,1fr);gap:8px}
+ .client a{min-height:61px;padding:11px 14px;gap:13px}
+ .client-mark{width:36px;height:36px;font-size:.77rem}
+ .project-search{width:100%}.project-search input{font-size:1rem}
+ footer{flex-wrap:wrap;gap:8px 17px}
+}
+@media(max-width:390px){
+ #projects-title{font-size:1.42rem;gap:8px}
+ .client a{gap:9px;padding:10px}.project-host{font-size:.91rem}
+ .client-mark{width:33px;height:33px;font-size:.7rem}
+}
+@media(max-width:350px){
+ #project-total{font-size:.75rem;padding:3px 6px}
+ #projects-title{font-size:1.25rem}
+ .client a{gap:7px;padding:9px}.project-host{font-size:.85rem}
+ .client .ic-outbound{width:15px;height:15px}
+}
+
 </style>
 </head>
 <body>
-<svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 3.7 5.5V11c0 5.2 4.6 9 8.3 11 3.7-2 8.3-5.8 8.3-11V5.5L12 2Z"/><path d="m8.6 11.8 2.3 2.3 4.7-5"/></symbol>
+<svg width="0" height="0" class="defs" aria-hidden="true" xmlns="http://www.w3.org/2000/svg"><defs><symbol id="i-outbound" viewBox="0 0 24 24"><path d="M5.5 18.5 18 6M6.8 6H18v11.2"/></symbol>
+<symbol id="i-search" viewBox="0 0 24 24"><circle cx="10.5" cy="10.5" r="7"/><path d="m16 16 5 5"/></symbol>
+<symbol id="i-shield" viewBox="0 0 24 24"><path d="M12 2 3.7 5.5V11c0 5.2 4.6 9 8.3 11 3.7-2 8.3-5.8 8.3-11V5.5L12 2Z"/><path d="m8.6 11.8 2.3 2.3 4.7-5"/></symbol>
 <symbol id="i-messages" viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-6 4v-4a2 2 0 0 1-1-2V5a2 2 0 0 1 2-2Z"/><path d="M6 8.5h12M6 12.5h8"/></symbol>
 <symbol id="i-network" viewBox="0 0 24 24"><circle cx="12" cy="5" r="3"/><circle cx="5" cy="18" r="3"/><circle cx="19" cy="18" r="3"/><path d="m10.5 8-4 7M13.5 8l4 7M8 18h8"/></symbol>
 <symbol id="i-github" viewBox="0 0 24 24"><path fill="currentColor" stroke="none" transform="scale(1.5)" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></symbol>
@@ -330,7 +385,7 @@ footer{margin-top:var(--gap);border-top:1px solid var(--border);justify-content:
   <nav id="nav" class="nav-links" aria-label="Main navigation">
    <a href="#home" class="active" aria-current="location">Overview</a>
    <a href="#research" data-acad>Research</a><a href="#publications" data-acad>Publications</a>
-   <a href="#expertise" data-pro hidden>Expertise</a><a href="#experience" data-pro hidden>Experience</a>
+   <a href="#expertise" data-pro hidden>Expertise</a><a href="#projects" data-pro hidden>Projects</a><a href="#experience" data-pro hidden>Experience</a>
    <a href="#education">Education</a><a href="#contact">Contact</a>
   </nav>
   <div class="nav-right">
@@ -356,7 +411,7 @@ footer{margin-top:var(--gap);border-top:1px solid var(--border);justify-content:
    </div>
    <div data-pro hidden>
     <p class="role">Web Developer &amp; Technology Consultant</p>
-    <p class="sub">I build WordPress sites and online stores, improve search visibility, and help teams put SAP HR systems into everyday use.</p>
+    <p class="sub">I build WordPress sites and online stores, improve search visibility, and help teams use SAP HR. <a class="hero-project" href="#projects">Explore my 24 web projects</a></p>
    </div>
    <div class="hero-cta">
     <a class="gh-btn primary" href="#contact"><svg class="icon ic-mail" aria-hidden="true"><use href="#i-mail"/></svg>Get in touch</a>
@@ -564,7 +619,7 @@ footer{margin-top:var(--gap);border-top:1px solid var(--border);justify-content:
   <div class="gh-section-head"><h2>Professional expertise</h2></div>
   <div class="pinned-grid">
    <details class="repo-card purple"><summary><span class="repo-card-top"><span class="repo-icon"><svg class="icon ic-globe" aria-hidden="true"><use href="#i-globe"/></svg></span><svg class="icon ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></span><strong>Web development</strong><span class="desc">Building and maintaining WordPress sites and WooCommerce stores.</span></summary>
-    <div class="more"><p>I’ve worked on more than 24 client sites, from healthcare organizations to retailers. I build page layouts, configure storefronts and tune page loading times.</p><div class="repo-keywords"><span>Elementor</span><span>WP Rocket</span></div></div>
+    <div class="more"><p>I build page layouts, configure storefronts and improve loading times for healthcare organizations, retailers and other clients.</p><a class="textlink work-shortcut" href="#projects">View all 24 projects <svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg></a><div class="repo-keywords"><span>Elementor</span><span>WP Rocket</span></div></div>
    </details>
    <details class="repo-card blue"><summary><span class="repo-card-top"><span class="repo-icon"><svg class="icon ic-seo" aria-hidden="true"><use href="#i-seo"/></svg></span><svg class="icon ic-plus" aria-hidden="true"><use href="#i-plus"/></svg></span><strong>Technical SEO</strong><span class="desc">Identifying issues that keep search engines from finding and indexing pages.</span></summary>
     <div class="more"><p>I audit websites, research search terms and use analytics to track how visitors find and use a site.</p><div class="repo-keywords"><span>Search Console</span><span>GA4</span><span>Ahrefs</span></div></div>
@@ -573,6 +628,44 @@ footer{margin-top:var(--gap);border-top:1px solid var(--border);justify-content:
     <div class="more"><p>On the Islamabad Electric Supply Company project, I helped define requirements, plan tests and train staff for launch.</p><div class="repo-keywords"><span>Personnel administration</span><span>ESS / MSS</span></div></div>
    </details>
   </div>
+ </section>
+ <section data-pro hidden id="projects" class="gh-section" aria-labelledby="projects-title">
+  <div class="gh-section-head project-head">
+   <h2 id="projects-title">Completed projects <span id="project-total">24</span></h2>
+   <div class="project-search" role="search" aria-label="Completed websites" hidden>
+    <svg class="icon ic-search" aria-hidden="true"><use href="#i-search"/></svg>
+    <input id="project-input" type="search" autocomplete="off" spellcheck="false" autocapitalize="none" placeholder="Search projects" aria-label="Search projects by domain" aria-controls="website-list">
+    <button id="clear-projects" type="button" aria-label="Clear project search" hidden><svg class="icon ic-cross" aria-hidden="true"><use href="#i-cross"/></svg></button>
+   </div>
+  </div>
+  <span class="sr-only" id="project-status" role="status"></span>
+  <ul id="website-list">
+   <li class="client purple"><a href="https://sns.med.sa/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">SNS</span><span class="project-host">sns.med.sa</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client blue"><a href="https://soa.org.sa/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">SOA</span><span class="project-host">soa.org.sa</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client mint"><a href="https://spids.org.sa/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">SP</span><span class="project-host">spids.org.sa</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client blue"><a href="https://tkm-sa.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">TKM</span><span class="project-host">tkm-sa.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client mint"><a href="https://almathel.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">AL</span><span class="project-host">almathel.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client purple"><a href="https://agssr.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">AG</span><span class="project-host">agssr.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client mint"><a href="https://baskethouse.sa/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">BH</span><span class="project-host">baskethouse.sa</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client purple"><a href="https://sems-conf.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">SE</span><span class="project-host">sems-conf.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client blue"><a href="https://rayatalmaidan.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">RM</span><span class="project-host">rayatalmaidan.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client purple"><a href="https://microartonline.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">MA</span><span class="project-host">microartonline.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client blue"><a href="https://saudiemailhost.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">SH</span><span class="project-host">saudiemailhost.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client mint"><a href="https://watanholding.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">WH</span><span class="project-host">watanholding.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client blue"><a href="https://purplecube.ae/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">PC</span><span class="project-host">purplecube.ae</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client mint"><a href="https://artimagulf.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">AG</span><span class="project-host">artimagulf.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client purple"><a href="https://saudiorthoassociation.org/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">SO</span><span class="project-host">saudiorthoassociation.org</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client mint"><a href="https://eventzsol.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">EZ</span><span class="project-host">eventzsol.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client purple"><a href="https://al-asala.sa/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">AS</span><span class="project-host">al-asala.sa</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client blue"><a href="https://www.alfailaq.com.sa/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">AF</span><span class="project-host">www.alfailaq.com.sa</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client purple"><a href="https://fuc-sa.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">FU</span><span class="project-host">fuc-sa.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client blue"><a href="https://vario.sa/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">VA</span><span class="project-host">vario.sa</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client mint"><a href="https://medtec.edu.pk/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">MT</span><span class="project-host">medtec.edu.pk</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client blue"><a href="https://mksapk.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">MK</span><span class="project-host">mksapk.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client mint"><a href="https://apkuea.com/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">AP</span><span class="project-host">apkuea.com</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+   <li class="client purple"><a href="https://settlementhouse.sa/" target="_blank" rel="noopener noreferrer"><span class="client-mark" aria-hidden="true">ST</span><span class="project-host">settlementhouse.sa</span><svg class="icon ic-outbound" aria-hidden="true"><use href="#i-outbound"/></svg><span class="sr-only"> (opens in a new tab)</span></a></li>
+  </ul>
+  <p class="project-empty" hidden>No projects match your search. <button type="button">Show all projects</button></p>
  </section>
  <section data-pro hidden id="experience" class="gh-section">
   <div class="gh-section-head"><h2>Experience</h2></div>
@@ -608,7 +701,7 @@ footer{margin-top:var(--gap);border-top:1px solid var(--border);justify-content:
  </section>
 </div>
 </main>
-<footer class="wrap"><span>© Muhammad Khalid</span><a href="#home">Back to top</a></footer>
+<footer class="wrap"><span>© Muhammad Khalid</span><a data-acad href="#projects">Web projects</a><a href="#home">Back to top</a></footer>
 <div id="feedback" role="status" aria-live="polite"></div>
 <script>
 'use strict';
@@ -697,9 +790,36 @@ try{
  const entries=papers.map(article=>article.querySelector('pre').textContent);
  downloadAll.href=URL.createObjectURL(new Blob([entries.join('\n\n')+'\n'],{type:'application/x-bibtex;charset=utf-8'}));
 }catch(e){/* The embedded download is available offline. */}
+const siteQuery=byId('project-input'), clearSearch=byId('clear-projects');
+const clients=all('#website-list li').map(el=>({el,host:el.querySelector('.project-host').textContent}));
+const emptyProjects=document.querySelector('.project-empty');
+function searchProjects(){
+ const term=siteQuery.value.trim().toLowerCase().replace(/^https?:\/\//,'').replace(/^www\./,'').split('/')[0];
+ let total=0;
+ for(const {el,host} of clients){
+  el.hidden=!host.includes(term);
+  if(!el.hidden)total++;
+ }
+ clearSearch.hidden=!siteQuery.value;
+ emptyProjects.hidden=total!==0;
+ byId('project-total').textContent=term?total+' / '+clients.length:String(clients.length);
+ byId('project-status').textContent=total+(total===1?' project':' projects')+' found';
+ track();
+}
+function resetProjects(focus){
+ siteQuery.value='';
+ searchProjects();
+ if(focus)siteQuery.focus();
+}
+siteQuery.addEventListener('input',searchProjects);
+clearSearch.onclick=emptyProjects.querySelector('button').onclick=()=>resetProjects(true);
+document.querySelector('.project-search').hidden=false;
+for(const link of all('a[href="#projects"]'))link.addEventListener('click',()=>{
+ if(siteQuery.value)resetProjects(false);
+});
 function resolveHash(){
  const id=location.hash.slice(1),node=byId(id),paper=node?.matches('.work');
- if(['professional','experience','expertise'].includes(id))setMode(true);
+ if(['professional','experience','expertise','projects'].includes(id))setMode(true);
  if(paper||['research','publications'].includes(id))setMode(false);
  if(paper&&node.hidden)showWorks('all');
  if(id==='professional')scrollTo(0,0);
